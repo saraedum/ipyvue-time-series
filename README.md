@@ -1,3 +1,5 @@
+⚠️ This packages is not functional anymore with a modern JupyterLab. Making it work again would require substantial effort, e.g., it would require a replacement of ipyvue-remote-component. Since I am not aware of anybody using this package at the momen, I am archiving it instead. ⚠️
+
 ipyvue-time-series
 ==================
 
